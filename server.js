@@ -10,7 +10,7 @@ import Anthropic from '@anthropic-ai/sdk';
 const run = promisify(execFile);
 const app = express();
 app.use(express.json());
-app.use(express.static('public'));
+app.use(express.static('Public'));
 
 const claude = new Anthropic(); // usa ANTHROPIC_API_KEY
 const TMP = path.resolve('tmp');
